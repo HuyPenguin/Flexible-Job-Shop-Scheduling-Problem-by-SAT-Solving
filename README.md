@@ -42,3 +42,24 @@ CP-SAT dùng OR-Tools, không yêu cầu license thương mại:
 python -m pip install ortools
 python src/main.py fjsp-instances\kacem\k1.json --solver cp-sat --time-limit 60
 ```
+
+## Chạy benchmark
+
+```powershell
+python src/benchmark.py --solvers sat --datasets kacem --time-limit 60 --output benchmark.csv
+```
+
+Cột `optimal` so sánh `best_makespan` với dữ liệu trong `fjsp-instances/instances.json`:
+
+| Dữ liệu tham chiếu | Kết quả | `optimal` |
+| --- | --- | --- |
+| Có `optimum` | `best_makespan == optimum` | `true` |
+| Có `optimum` | `best_makespan > optimum` | `false` |
+| Có `optimum` | `best_makespan < optimum` | `new` |
+| `optimum = null`, có bounds | `best_makespan < UB` | `new` |
+| `optimum = null`, có bounds | `best_makespan == UB` | `matched` |
+| `optimum = null`, có bounds | `best_makespan > UB` | `no ans` |
+| Bất kỳ | `best_makespan = null` hoặc solver gặp lỗi | `no ans` |
+
+`UB` là `bounds.upper`; `matched` nghĩa là đạt UB đã biết, chưa khẳng định tối ưu.
+Giữ nguyên `best_makespan` do solver trả về, kể cả khi vượt UB.

@@ -34,7 +34,7 @@ def run_benchmark(records, solvers, time_limit, output):
             instance = parse_fjsp_data(str(INSTANCES / record['path']))
             for name, solve in solvers.items():
                 started = perf_counter()
-                optimal = 'false'
+                optimal = 'no ans'
                 try:
                     result = solve(instance, config)
                 except Exception as exc:
@@ -46,14 +46,18 @@ def run_benchmark(records, solvers, time_limit, output):
                     elapsed = result.total_time_s
                     value = result.objective
                     if value is not None:
-                        if bounds is None:
-                            optimal = 'true' if value == optimum else 'false'
-                        elif bounds['lower'] <= value <= bounds['upper']:
-                            optimal = 'new'
-                        else:
-                            # Outside the interval, compare null with the catalog optimum.
-                            value = None
-                            optimal = 'true' if optimum is None else 'false'
+                        if optimum is not None:
+                            if value == optimum:
+                                optimal = 'true'
+                            elif value > optimum:
+                                optimal = 'false'
+                            else:
+                                optimal = 'new'
+                        elif bounds is not None:
+                            if value < bounds['upper']:
+                                optimal = 'new'
+                            elif value == bounds['upper']:
+                                optimal = 'matched'
                 writer.writerow([name, dataset, record['name'],
                                  'null' if value is None else value, elapsed, optimal])
                 stream.flush()

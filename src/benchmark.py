@@ -67,7 +67,7 @@ def run_benchmark(records, solvers, time_limit, output):
 def main():
     modules = {p.parent.name: f'solvers.{p.parent.name}.solver'
                for p in (SRC / 'solvers').glob('*/solver.py')}
-    modules['paper'] = 'test.solver'
+    # modules['paper'] = 'test.solver'
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--solvers', nargs='+', choices=sorted(modules), default=['sat'])
     parser.add_argument('--datasets', '--dataset', nargs='+', required=True,

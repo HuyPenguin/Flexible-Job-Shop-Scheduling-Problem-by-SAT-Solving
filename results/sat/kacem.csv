@@ -1,5 +1,1 @@
-solver,dataset,instance,best_makespan,total_time_s,optimal
-sat,kacem,k1,11,0.014135099947452545,true
-sat,kacem,k2,11,0.09803670004475862,true
-sat,kacem,k3,7,0.03992739995010197,true
-sat,kacem,k4,11,27.40199110005051,new
+solver,dataset,instance,best_makespan,total_time_s,optimal,status,lower_bound,termination_reason

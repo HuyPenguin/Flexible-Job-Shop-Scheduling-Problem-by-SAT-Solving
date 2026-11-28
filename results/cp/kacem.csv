@@ -1,0 +1,5 @@
+solver,dataset,instance,best_makespan,total_time_s,optimal
+cp,kacem,k1,11,0.384756000014022,true
+cp,kacem,k2,11,0.11773559998255223,true
+cp,kacem,k3,7,0.07503649999853224,true
+cp,kacem,k4,11,49.80076530005317,new

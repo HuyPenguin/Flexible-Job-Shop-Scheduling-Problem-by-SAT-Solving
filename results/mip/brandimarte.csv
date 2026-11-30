@@ -1,0 +1,16 @@
+solver,dataset,instance,best_makespan,total_time_s,optimal
+mip,brandimarte,mk01,40,28.245909599994775,true
+mip,brandimarte,mk02,null,301.0812076000002,no ans
+mip,brandimarte,mk03,231,303.07295049999084,false
+mip,brandimarte,mk04,61,300.5667376000056,false
+mip,brandimarte,mk05,null,301.3558842000057,no ans
+mip,brandimarte,mk06,null,305.2174221999885,no ans
+mip,brandimarte,mk07,null,302.5808079999988,no ans
+mip,brandimarte,mk08,548,301.924691799999,false
+mip,brandimarte,mk09,null,304.91461499998695,no ans
+mip,brandimarte,mk10,null,308.2985233999934,no ans
+mip,brandimarte,mk11,null,302.71963769999275,no ans
+mip,brandimarte,mk12,null,301.588906200006,no ans
+mip,brandimarte,mk13,null,309.9264855999936,no ans
+mip,brandimarte,mk14,805,302.5684435000003,false
+mip,brandimarte,mk15,null,306.23587769998994,no ans

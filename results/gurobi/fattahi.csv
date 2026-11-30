@@ -1,0 +1,21 @@
+solver,dataset,instance,best_makespan,total_time_s,optimal
+gurobi,fattahi,sfjs01,66,0.056251200003316626,true
+gurobi,fattahi,sfjs02,107,0.017539200009196065,true
+gurobi,fattahi,sfjs03,221,0.040331399999558926,matched
+gurobi,fattahi,sfjs04,355,0.035637200009659864,no ans
+gurobi,fattahi,sfjs05,119,0.11680440000782255,matched
+gurobi,fattahi,sfjs06,320,0.03130740000051446,matched
+gurobi,fattahi,sfjs07,397,0.03026769999996759,true
+gurobi,fattahi,sfjs08,253,0.06218970000918489,matched
+gurobi,fattahi,sfjs09,210,0.04463880001276266,true
+gurobi,fattahi,sfjs10,516,0.06834110000636429,matched
+gurobi,fattahi,mfjs01,468,0.3499630000005709,matched
+gurobi,fattahi,mfjs02,446,0.5172060000040801,matched
+gurobi,fattahi,mfjs03,466,0.6218933000054676,matched
+gurobi,fattahi,mfjs04,554,2.4454753000027267,matched
+gurobi,fattahi,mfjs05,514,1.816470499994466,matched
+gurobi,fattahi,mfjs06,634,2.7703615999926114,matched
+gurobi,fattahi,mfjs07,879,12.13309780000418,matched
+gurobi,fattahi,mfjs08,884,300.1770577999996,matched
+gurobi,fattahi,mfjs09,1116,300.3808857999975,no ans
+gurobi,fattahi,mfjs10,1273,300.34747969999444,no ans

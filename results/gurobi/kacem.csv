@@ -1,0 +1,5 @@
+solver,dataset,instance,best_makespan,total_time_s,optimal
+gurobi,kacem,k1,11,0.7792009000113467,true
+gurobi,kacem,k2,11,6.104456300003221,true
+gurobi,kacem,k3,7,16.831817600002978,true
+gurobi,kacem,k4,16,301.7640519999986,false

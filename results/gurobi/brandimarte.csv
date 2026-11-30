@@ -1,0 +1,16 @@
+solver,dataset,instance,best_makespan,total_time_s,optimal
+gurobi,brandimarte,mk01,40,67.32015709999541,true
+gurobi,brandimarte,mk02,28,302.250718700001,no ans
+gurobi,brandimarte,mk03,264,303.53447879999294,false
+gurobi,brandimarte,mk04,63,300.5950138000044,false
+gurobi,brandimarte,mk05,192,301.2025819999981,no ans
+gurobi,brandimarte,mk06,98,304.194602100004,no ans
+gurobi,brandimarte,mk07,203,301.5116473999951,no ans
+gurobi,brandimarte,mk08,533,301.49885860001086,false
+gurobi,brandimarte,mk09,615,304.4788855999941,false
+gurobi,brandimarte,mk10,null,305.37436999999045,no ans
+gurobi,brandimarte,mk11,765,302.6914148999931,no ans
+gurobi,brandimarte,mk12,610,301.16409629999544,false
+gurobi,brandimarte,mk13,5478,307.36796829999366,no ans
+gurobi,brandimarte,mk14,null,302.33162959999754,no ans
+gurobi,brandimarte,mk15,null,306.0592037000024,no ans

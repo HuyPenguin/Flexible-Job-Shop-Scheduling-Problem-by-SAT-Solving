@@ -63,3 +63,16 @@ Cột `optimal` so sánh `best_makespan` với dữ liệu trong `fjsp-instances
 
 `UB` là `bounds.upper`; `matched` nghĩa là đạt UB đã biết, chưa khẳng định tối ưu.
 Giữ nguyên `best_makespan` do solver trả về, kể cả khi vượt UB.
+
+## Sinh biểu đồ so sánh
+
+Cài Matplotlib và chạy từ thư mục gốc dự án:
+
+```powershell
+python -m pip install matplotlib
+python generate_figures.py
+```
+
+Script đọc các CSV trong `results/` và sinh 5 biểu đồ ở cả định dạng PNG và
+PDF trong `results/figures/`. Có thể đổi thư mục dữ liệu hoặc nơi lưu bằng
+`--results-dir` và `--output-dir`.
